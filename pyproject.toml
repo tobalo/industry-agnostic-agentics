@@ -1,0 +1,14 @@
+[project]
+name = "langraph-industry-agents"
+version = "0.1.0"
+description = "Orchestrator-worker agent pattern with LangGraph, MCP tools, and LangSmith observability"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-anthropic>=0.3.12",
+    "langgraph>=0.2.60",
+    "langchain-mcp-adapters>=0.1.0",
+    "langchain-core>=0.3.30",
+    "mcp-server-fetch>=2025.1.17",
+    "python-dotenv>=1.0.1",
+]
