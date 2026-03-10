@@ -61,7 +61,7 @@ mkdir -p data/mcp-demo
 echo "Hello MCP" > data/mcp-demo/test.txt
 
 # run
-uv run python main.py
+uv run main.py
 ```
 
 ## How it works
@@ -72,6 +72,7 @@ uv run python main.py
 4. **Synthesizer** — collects all `worker_results` (via the `operator.add` reducer) and asks Claude to produce one coherent answer.
 
 Workers have access to two MCP servers:
+
 - **filesystem** — read/write/search files in the configured `ALLOWED_DIR`
 - **fetch** — retrieve and parse web pages
 
